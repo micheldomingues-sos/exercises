@@ -4,9 +4,6 @@ values = 0
 
 # Take one row as input (values separated by spaces)
 
-#row = list(map(int, input("Enter row values: ").split()))
-#matrix.append(row)
-
 #Insert input values into a function
 
 for i in range(0, 5):
